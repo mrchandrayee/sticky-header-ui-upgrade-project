@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sticky Header UI Upgrade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head><body><main class="page">
+<header class="hero-title"><h1>STICKY HEADER UI UPGRADE</h1><p>HTML | CSS | JS</p></header>
+
+<section class="demo-section">
+<h2>BASIC STICKY HEADER</h2>
+<div class="preview basic-preview" tabindex="0" aria-label="Basic sticky header preview; scroll inside to test">
+  <header class="basic-header">
+    <a class="brand basic-brand" href="#basic-home"><span class="brand-at">@</span>DesignCodeWithAV</a>
+    <nav class="basic-nav" aria-label="Basic navigation">
+      <a class="active" href="#basic-home">Home</a><a href="#basic-about">About</a><a href="#basic-services">Services</a><a href="#basic-work">Work</a><a href="#basic-contact">Contact</a>
+    </nav>
+    <a class="basic-cta" href="#basic-contact">Get Started</a>
+  </header>
+  <div class="preview-content" id="basic-home">
+    <h3>Design &amp; Code With AV</h3>
+    <p>Discover creative UI concepts, modern web experiences, and smooth<br class="desktop-break"> front-end interactions designed to inspire and elevate your digital projects.</p>
+    <div class="spacer-content"><p id="basic-about">Explore thoughtful design and modern development.</p><p id="basic-services">Services · UI Design · Front-end Development</p><p id="basic-work">Work · Creative web experiences</p><p id="basic-contact">Like, Share, Follow, and Subscribe for more creative UI ideas.</p></div>
+  </div>
+</div>
+</section>
+
+<section class="demo-section premium-section">
+<h2>PREMIUM STICKY HEADER</h2>
+<div class="preview premium-preview" tabindex="0" aria-label="Premium sticky header preview; scroll inside to test">
+  <header class="premium-header" id="premiumHeader">
+    <a class="brand premium-brand" href="#premium-home"><span class="premium-logo">@</span>DesignCodeWithAV</a>
+    <nav class="premium-nav" aria-label="Premium navigation">
+      <a class="active" href="#premium-home">Home</a><a href="#premium-about">About</a><a href="#premium-services">Services</a><a href="#premium-work">Work</a><a href="#premium-blog">Blog</a><a href="#premium-contact">Contact</a>
+    </nav>
+    <a class="premium-cta" href="#premium-contact"><span>Get Started</span><b>→</b></a>
+  </header>
+  <div class="preview-content" id="premium-home">
+    <h3>Design &amp; Code With AV</h3>
+    <p>Discover creative UI concepts, modern web experiences, and smooth<br class="desktop-break"> front-end interactions designed to inspire and elevate your digital projects.</p>
+    <div class="spacer-content"><p id="premium-about">Explore thoughtful design and modern development.</p><p id="premium-services">Services · UI Design · Front-end Development</p><p id="premium-work">Work · Creative web experiences</p><p id="premium-blog">Blog · Ideas and inspiration</p><p id="premium-contact">Like, Share, Follow, and Subscribe for more creative UI ideas.</p></div>
+  </div>
+</div>
+</section>
+<footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+<section class="code-grid">
+<div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>HTML</b></div><pre><code>&lt;header class="premium-header"
+  id="premiumHeader"&gt;
+  &lt;div class="premium-logo"&gt;&lt;/div&gt;
+  &lt;nav class="premium-nav"&gt;
+    &lt;a href="#" class="active"&gt;Home&lt;/a&gt;
+    &lt;a href="#"&gt;About&lt;/a&gt;
+    &lt;a href="#"&gt;Services&lt;/a&gt;
+    &lt;a href="#"&gt;Work&lt;/a&gt;
+    &lt;a href="#"&gt;Blog&lt;/a&gt;
+    &lt;a href="#"&gt;Contact&lt;/a&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;</code></pre></div>
+<div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>CSS</b></div><pre><code><em>.premium-header</em> {
+  position: sticky;
+  top: 20px;
+  width: calc(100% - 50px);
+  height: 70px;
+  margin: 0 auto;
+  padding: 0 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255,255,255,.92);
+  border: 1px solid #e8e8f8;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.08);
+}</code></pre></div>
+</section>
+</main><script src="js/app.js"></script></body></html>
